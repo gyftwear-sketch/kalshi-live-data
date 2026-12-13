@@ -1,1 +1,5 @@
-{"paused": false, "updated_utc": "2026-12-13T17:27:54.939587+00:00", "by": "setup"}
+{
+  "paused": true,
+  "updated_utc": "2026-12-13T17:30:27.442Z",
+  "by": "dashboard"
+}
