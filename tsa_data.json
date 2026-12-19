@@ -1,0 +1,3250 @@
+{
+  "strategy": "tsa",
+  "display_name": "TSA Screenings",
+  "updated_utc": "2026-12-19T14:59:35.700329+00:00",
+  "updated_et": "2026-12-19 09:59:35 ET",
+  "paper_only": true,
+  "summary": {
+    "bankroll": 1000.0,
+    "cash": 1026.49,
+    "exposure": 42.68,
+    "equity": 1095.09,
+    "realized_pnl": 69.17,
+    "unrealized_pnl": 12.385222746312477,
+    "unrealized_basis": "expected value at current model probability",
+    "win_rate": 0.23529411764705882,
+    "wins": 4,
+    "losses": 13,
+    "brier_score": 0.2512432875008932,
+    "open_count": 6,
+    "settled_count": 17,
+    "early_exits_count": 1,
+    "early_exit_realized_pnl": 1.5599999999999987,
+    "hold_to_expiry_pnl_total": -7.08,
+    "exit_vs_hold_delta": 8.639999999999999,
+    "early_exits_awaiting_settlement": 0,
+    "markets_scanned": 38,
+    "tradeable_count": 1,
+    "liquid_count": 7
+  },
+  "open_trades": [
+    {
+      "id": 23,
+      "ts_utc": "2026-12-18T14:21:33.320588+00:00",
+      "ticker": "KXTSAD-26DEC18-T2600000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-18",
+      "bracket": "At least 2,600,000 passengers",
+      "side": "NO",
+      "qty": 78,
+      "entry_price": 0.1,
+      "fee_per": 0.00641025641025641,
+      "stake": 8.3,
+      "model_yes_prob": 0.6937155082705411,
+      "win_prob": 0.30628449172945893,
+      "market_prob": 0.1,
+      "net_edge": 0.1998742353192025,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-19T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.1, 78]]"
+    },
+    {
+      "id": 22,
+      "ts_utc": "2026-12-18T14:21:30.570864+00:00",
+      "ticker": "KXTSAD-26DEC18-T2700000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-18",
+      "bracket": "At least 2,700,000 passengers",
+      "side": "NO",
+      "qty": 18,
+      "entry_price": 0.52,
+      "fee_per": 0.017777777777777778,
+      "stake": 9.68,
+      "model_yes_prob": 0.36984490882337195,
+      "win_prob": 0.630155091176628,
+      "market_prob": 0.52,
+      "net_edge": 0.09237731339885025,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-19T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.52, 18]]"
+    },
+    {
+      "id": 16,
+      "ts_utc": "2026-12-14T15:46:28.603044+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.35",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.35 million",
+      "side": "YES",
+      "qty": 14,
+      "entry_price": 0.64,
+      "fee_per": 0.016428571428571428,
+      "stake": 9.190000000000001,
+      "model_yes_prob": 0.8467145426737739,
+      "win_prob": 0.8467145426737739,
+      "market_prob": 0.64,
+      "net_edge": 0.19028597124520244,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-21T04:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.64, 14]]"
+    },
+    {
+      "id": 15,
+      "ts_utc": "2026-12-14T15:46:26.880157+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.40",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.4 million",
+      "side": "YES",
+      "qty": 1,
+      "entry_price": 0.5,
+      "fee_per": 0.02,
+      "stake": 0.52,
+      "model_yes_prob": 0.6933790260983868,
+      "win_prob": 0.6933790260983868,
+      "market_prob": 0.5,
+      "net_edge": 0.17337902609838676,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-21T04:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.5, 1]]"
+    },
+    {
+      "id": 14,
+      "ts_utc": "2026-12-14T15:46:25.238080+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.45",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.45 million",
+      "side": "YES",
+      "qty": 21,
+      "entry_price": 0.28,
+      "fee_per": 0.014285714285714285,
+      "stake": 6.180000000000001,
+      "model_yes_prob": 0.4953957830960284,
+      "win_prob": 0.4953957830960284,
+      "market_prob": 0.28,
+      "net_edge": 0.20111006881031407,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-21T04:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.28, 21]]"
+    },
+    {
+      "id": 13,
+      "ts_utc": "2026-12-14T15:46:23.562526+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.50",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.5 million",
+      "side": "YES",
+      "qty": 52,
+      "entry_price": 0.16,
+      "fee_per": 0.009423076923076923,
+      "stake": 8.81,
+      "model_yes_prob": 0.29856442674809613,
+      "win_prob": 0.29856442674809613,
+      "market_prob": 0.16,
+      "net_edge": 0.1291413498250192,
+      "status": "open",
+      "settled_ts_utc": null,
+      "result": null,
+      "payout": null,
+      "net_pnl": null,
+      "exit_reason": null,
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": null,
+      "settlement_result": null,
+      "hold_to_expiry_pnl": null,
+      "exit_vs_hold_delta": null,
+      "exit_model_prob": null,
+      "close_time": "2026-12-21T04:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.16, 52]]"
+    }
+  ],
+  "settled_trades": [
+    {
+      "id": 21,
+      "ts_utc": "2026-12-17T14:50:15.505557+00:00",
+      "ticker": "KXTSAD-26DEC17-T2400000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-17",
+      "bracket": "At least 2,400,000 passengers",
+      "side": "NO",
+      "qty": 78,
+      "entry_price": 0.1,
+      "fee_per": 0.00641025641025641,
+      "stake": 8.3,
+      "model_yes_prob": 0.7750713890852402,
+      "win_prob": 0.2249286109147598,
+      "market_prob": 0.1,
+      "net_edge": 0.11851835450450338,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-18T14:21:27.007492+00:00",
+      "result": "yes",
+      "payout": 0.0,
+      "net_pnl": -8.3,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-18T14:21:27.007513+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": -8.3,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-18T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.1, 78]]"
+    },
+    {
+      "id": 20,
+      "ts_utc": "2026-12-17T14:11:45.370432+00:00",
+      "ticker": "KXTSAD-26DEC17-T2500000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-17",
+      "bracket": "At least 2,500,000 passengers",
+      "side": "NO",
+      "qty": 23,
+      "entry_price": 0.39,
+      "fee_per": 0.016956521739130436,
+      "stake": 9.360000000000001,
+      "model_yes_prob": 0.439789727424601,
+      "win_prob": 0.560210272575399,
+      "market_prob": 0.39,
+      "net_edge": 0.15325375083626858,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-18T14:21:26.220831+00:00",
+      "result": "yes",
+      "payout": 0.0,
+      "net_pnl": -9.360000000000001,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-18T14:21:26.220853+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": -9.360000000000001,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-18T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.39, 23]]"
+    },
+    {
+      "id": 19,
+      "ts_utc": "2026-12-16T17:55:04.381068+00:00",
+      "ticker": "KXTSAD-26DEC16-T2200000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-16",
+      "bracket": "At least 2,200,000 passengers",
+      "side": "NO",
+      "qty": 17,
+      "entry_price": 0.53,
+      "fee_per": 0.01764705882352941,
+      "stake": 9.31,
+      "model_yes_prob": 0.26656354783712866,
+      "win_prob": 0.7334364521628713,
+      "market_prob": 0.53,
+      "net_edge": 0.1857893933393419,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-17T14:30:00.156083+00:00",
+      "result": "yes",
+      "payout": 0.0,
+      "net_pnl": -9.31,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-17T14:30:00.156110+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": -9.31,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-17T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.53, 17]]"
+    },
+    {
+      "id": 18,
+      "ts_utc": "2026-12-16T15:03:57.593155+00:00",
+      "ticker": "KXTSAD-26DEC16-T2100000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-16",
+      "bracket": "At least 2,100,000 passengers",
+      "side": "NO",
+      "qty": 78,
+      "entry_price": 0.1,
+      "fee_per": 0.00641025641025641,
+      "stake": 8.3,
+      "model_yes_prob": 0.6592945329531551,
+      "win_prob": 0.3407054670468449,
+      "market_prob": 0.1,
+      "net_edge": 0.23429521063658848,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-17T14:29:59.651078+00:00",
+      "result": "yes",
+      "payout": 0.0,
+      "net_pnl": -8.3,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-17T14:29:59.651098+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": -8.3,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-17T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.1, 78]]"
+    },
+    {
+      "id": 17,
+      "ts_utc": "2026-12-15T17:27:56.058722+00:00",
+      "ticker": "KXTSAD-26DEC15-T1900000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-15",
+      "bracket": "At least 1,900,000 passengers",
+      "side": "NO",
+      "qty": 38,
+      "entry_price": 0.23,
+      "fee_per": 0.01263157894736842,
+      "stake": 9.22,
+      "model_yes_prob": 0.6309751496807063,
+      "win_prob": 0.36902485031929366,
+      "market_prob": 0.23,
+      "net_edge": 0.12639327137192524,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-16T14:26:51.411072+00:00",
+      "result": "yes",
+      "payout": 0.0,
+      "net_pnl": -9.22,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-16T14:26:51.411092+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": -9.22,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-16T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.23, 38]]"
+    },
+    {
+      "id": 12,
+      "ts_utc": "2026-12-14T15:28:21.129095+00:00",
+      "ticker": "KXTSAD-26DEC14-T2200000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-14",
+      "bracket": "At least 2,200,000 passengers",
+      "side": "YES",
+      "qty": 5,
+      "entry_price": 0.87,
+      "fee_per": 0.008,
+      "stake": 4.39,
+      "model_yes_prob": 0.9778243556839952,
+      "win_prob": 0.9778243556839952,
+      "market_prob": 0.87,
+      "net_edge": 0.09982435568399528,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-15T14:26:18.100059+00:00",
+      "result": "yes",
+      "payout": 5.0,
+      "net_pnl": 0.6100000000000003,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-15T14:26:18.100078+00:00",
+      "settlement_result": "yes",
+      "hold_to_expiry_pnl": 0.6100000000000003,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-15T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.87, 5]]"
+    },
+    {
+      "id": 11,
+      "ts_utc": "2026-12-14T15:02:51.573040+00:00",
+      "ticker": "KXTSAD-26DEC14-T2500000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-14",
+      "bracket": "At least 2,500,000 passengers",
+      "side": "YES",
+      "qty": 85,
+      "entry_price": 0.09,
+      "fee_per": 0.005764705882352941,
+      "stake": 8.139999999999999,
+      "model_yes_prob": 0.203273324284587,
+      "win_prob": 0.203273324284587,
+      "market_prob": 0.09,
+      "net_edge": 0.10750861840223407,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-15T14:26:17.581633+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -8.139999999999999,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-15T14:26:17.581661+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -8.139999999999999,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-15T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.09, 85]]"
+    },
+    {
+      "id": 10,
+      "ts_utc": "2026-12-14T14:07:25.244199+00:00",
+      "ticker": "KXTSAD-26DEC14-T2300000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-14",
+      "bracket": "At least 2,300,000 passengers",
+      "side": "YES",
+      "qty": 6,
+      "entry_price": 0.5,
+      "fee_per": 0.018333333333333333,
+      "stake": 3.11,
+      "model_yes_prob": 0.8468315503230872,
+      "win_prob": 0.8468315503230872,
+      "market_prob": 0.5,
+      "net_edge": 0.3284982169897539,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-15T14:26:17.064082+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -3.11,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-15T14:26:17.064106+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -3.11,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-15T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.5, 6]]"
+    },
+    {
+      "id": 9,
+      "ts_utc": "2026-12-14T14:07:23.628055+00:00",
+      "ticker": "KXTSAD-26DEC14-T2400000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-14",
+      "bracket": "At least 2,400,000 passengers",
+      "side": "YES",
+      "qty": 6,
+      "entry_price": 0.18,
+      "fee_per": 0.011666666666666667,
+      "stake": 1.1500000000000001,
+      "model_yes_prob": 0.5307555857068957,
+      "win_prob": 0.5307555857068957,
+      "market_prob": 0.18,
+      "net_edge": 0.33908891904022903,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-15T14:26:16.573081+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -1.1500000000000001,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-15T14:26:16.573108+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -1.1500000000000001,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-15T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.18, 6]]"
+    },
+    {
+      "id": 8,
+      "ts_utc": "2026-12-13T23:30:58.856325+00:00",
+      "ticker": "KXTSAD-26DEC13-T2500000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-13",
+      "bracket": "At least 2,500,000 passengers",
+      "side": "YES",
+      "qty": 3,
+      "entry_price": 0.3,
+      "fee_per": 0.016666666666666666,
+      "stake": 0.95,
+      "model_yes_prob": 0.4569591427416225,
+      "win_prob": 0.4569591427416225,
+      "market_prob": 0.3,
+      "net_edge": 0.14029247607495587,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:57.336602+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -0.95,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:57.336627+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -0.95,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-14T11:59:00Z",
+      "live_like": 1,
+      "fills": "[[0.3, 3]]"
+    },
+    {
+      "id": 7,
+      "ts_utc": "2026-12-13T14:16:09.032736+00:00",
+      "ticker": "KXTSAD-26DEC13-T2400000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-13",
+      "bracket": "At least 2,400,000 passengers",
+      "side": "NO",
+      "qty": 111,
+      "entry_price": 0.08,
+      "fee_per": 0.01,
+      "stake": 9.99,
+      "model_yes_prob": 0.7878715659321177,
+      "win_prob": 0.2121284340678823,
+      "market_prob": 0.08,
+      "net_edge": 0.12212843406788228,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:56.789558+00:00",
+      "result": "no",
+      "payout": 111.0,
+      "net_pnl": 101.01,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:56.789582+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": 101.01,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-14T11:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 6,
+      "ts_utc": "2026-12-13T14:16:09.031030+00:00",
+      "ticker": "KXTSAD-26DEC13-T2600000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-13",
+      "bracket": "At least 2,600,000 passengers",
+      "side": "YES",
+      "qty": 166,
+      "entry_price": 0.05,
+      "fee_per": 0.01,
+      "stake": 9.96,
+      "model_yes_prob": 0.16362476989874764,
+      "win_prob": 0.16362476989874764,
+      "market_prob": 0.05,
+      "net_edge": 0.10362476989874764,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:56.282162+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -9.96,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:56.282178+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -9.96,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-14T11:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 4,
+      "ts_utc": "2026-12-12T14:31:13.733783+00:00",
+      "ticker": "KXTSAD-26DEC12-T2100000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-12",
+      "bracket": "At least 2,100,000 passengers",
+      "side": "YES",
+      "qty": 33,
+      "entry_price": 0.28,
+      "fee_per": 0.02,
+      "stake": 9.900000000000002,
+      "model_yes_prob": 0.39485083145975053,
+      "win_prob": 0.39485083145975053,
+      "market_prob": 0.28,
+      "net_edge": 0.0948508314597505,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:55.832322+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -9.900000000000002,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:55.832352+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -9.900000000000002,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-13T11:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 2,
+      "ts_utc": "2026-12-12T00:40:02.990350+00:00",
+      "ticker": "KXTSAD-26DEC11-T2500000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-11",
+      "bracket": "At least 2,500,000 passengers",
+      "side": "NO",
+      "qty": 55,
+      "entry_price": 0.17,
+      "fee_per": 0.01,
+      "stake": 9.9,
+      "model_yes_prob": 0.6719751577969779,
+      "win_prob": 0.3280248422030221,
+      "market_prob": 0.17,
+      "net_edge": 0.14802484220302206,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:55.293277+00:00",
+      "result": "no",
+      "payout": 55.0,
+      "net_pnl": 45.1,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:55.293291+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": 45.1,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-12T11:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 1,
+      "ts_utc": "2026-12-12T00:40:02.989640+00:00",
+      "ticker": "KXTSAD-26DEC11-T2600000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-11",
+      "bracket": "At least 2,600,000 passengers",
+      "side": "YES",
+      "qty": 3,
+      "entry_price": 0.06,
+      "fee_per": 0.01,
+      "stake": 0.20999999999999996,
+      "model_yes_prob": 0.3349819109090899,
+      "win_prob": 0.3349819109090899,
+      "market_prob": 0.06,
+      "net_edge": 0.2649819109090899,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:26:54.788563+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -0.20999999999999996,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:26:54.788580+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -0.20999999999999996,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-12T11:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 3,
+      "ts_utc": "2026-12-12T00:40:03.255108+00:00",
+      "ticker": "KXTSAW-26DEC13-A2.30",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-13",
+      "bracket": "Above 2.3 million",
+      "side": "YES",
+      "qty": 12,
+      "entry_price": 0.09,
+      "fee_per": 0.01,
+      "stake": 1.2,
+      "model_yes_prob": 0.19284320747260464,
+      "win_prob": 0.19284320747260464,
+      "market_prob": 0.09,
+      "net_edge": 0.09284320747260465,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-14T14:07:15.949339+00:00",
+      "result": "no",
+      "payout": 0.0,
+      "net_pnl": -1.2,
+      "exit_reason": "EXPIRY",
+      "exit_price": null,
+      "exit_fee": null,
+      "closed_at": "2026-12-14T14:07:15.949353+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -1.2,
+      "exit_vs_hold_delta": 0.0,
+      "exit_model_prob": null,
+      "close_time": "2026-12-14T04:59:00Z",
+      "live_like": null,
+      "fills": null
+    },
+    {
+      "id": 5,
+      "ts_utc": "2026-12-12T22:04:40.344104+00:00",
+      "ticker": "KXTSAW-26DEC13-A2.25",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-13",
+      "bracket": "Above 2.25 million",
+      "side": "YES",
+      "qty": 12,
+      "entry_price": 0.57,
+      "fee_per": 0.02,
+      "stake": 7.08,
+      "model_yes_prob": 0.6802179064833715,
+      "win_prob": 0.6802179064833715,
+      "market_prob": 0.57,
+      "net_edge": 0.0902179064833716,
+      "status": "settled",
+      "settled_ts_utc": "2026-12-13T18:57:04.920306+00:00",
+      "result": null,
+      "payout": 8.879999999999999,
+      "net_pnl": 1.5599999999999987,
+      "exit_reason": "EDGE_GONE",
+      "exit_price": 0.74,
+      "exit_fee": 0.24,
+      "closed_at": "2026-12-13T18:57:04.920306+00:00",
+      "settlement_result": "no",
+      "hold_to_expiry_pnl": -7.08,
+      "exit_vs_hold_delta": 8.639999999999999,
+      "exit_model_prob": 0.6802179064833715,
+      "close_time": "2026-12-14T04:59:00Z",
+      "live_like": null,
+      "fills": null
+    }
+  ],
+  "top_scans": [
+    {
+      "scanned_utc": "2026-12-19T14:59:34.876245+00:00",
+      "ticker": "KXTSAD-26DEC19-T2600000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,600,000 passengers",
+      "model_yes_prob": 0.4750222871705746,
+      "yes_bid": 0.73,
+      "yes_ask": 0.8,
+      "no_bid": 0.2,
+      "no_ask": 0.27,
+      "best_side": "NO",
+      "win_prob": 0.5249777128294254,
+      "net_edge": 0.2349777128294254,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "MISSED FILL (thin_book)"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:33.139124+00:00",
+      "ticker": "KXTSAD-26DEC19-T2700000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,700,000 passengers",
+      "model_yes_prob": 0.1837078370426557,
+      "yes_bid": 0.28,
+      "yes_ask": 0.4,
+      "no_bid": 0.6,
+      "no_ask": 0.72,
+      "best_side": "NO",
+      "win_prob": 0.8162921629573443,
+      "net_edge": 0.07629216295734433,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.686002+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.40",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.4 million",
+      "model_yes_prob": 0.7091943496190689,
+      "yes_bid": 0.78,
+      "yes_ask": 0.82,
+      "no_bid": 0.18,
+      "no_ask": 0.22,
+      "best_side": "NO",
+      "win_prob": 0.2908056503809311,
+      "net_edge": 0.050805650380931086,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "HOLDING"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:34.880577+00:00",
+      "ticker": "KXTSAD-26DEC19-T2300000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,300,000 passengers",
+      "model_yes_prob": 0.99,
+      "yes_bid": 0.82,
+      "yes_ask": 0.93,
+      "no_bid": 0.07,
+      "no_ask": 0.18,
+      "best_side": "YES",
+      "win_prob": 0.99,
+      "net_edge": 0.04999999999999994,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:34.879861+00:00",
+      "ticker": "KXTSAD-26DEC19-T2400000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,400,000 passengers",
+      "model_yes_prob": 0.9569259365564858,
+      "yes_bid": 0.79,
+      "yes_ask": 0.92,
+      "no_bid": 0.08,
+      "no_ask": 0.21,
+      "best_side": "YES",
+      "win_prob": 0.9569259365564858,
+      "net_edge": 0.026925936556485792,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.687062+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.35",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.35 million",
+      "model_yes_prob": 0.9607696187372741,
+      "yes_bid": 0.94,
+      "yes_ask": 0.99,
+      "no_bid": 0.01,
+      "no_ask": 0.06,
+      "best_side": "NO",
+      "win_prob": 0.03923038126272593,
+      "net_edge": -0.030769618737274067,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "HOLDING"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.685068+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.45",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.45 million",
+      "model_yes_prob": 0.2553903724102826,
+      "yes_bid": 0.22,
+      "yes_ask": 0.28,
+      "no_bid": 0.72,
+      "no_ask": 0.78,
+      "best_side": "YES",
+      "win_prob": 0.2553903724102826,
+      "net_edge": -0.04460962758971741,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "HOLDING"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.677746+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.80",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.8 million",
+      "model_yes_prob": 0.01,
+      "yes_bid": 0.0,
+      "yes_ask": 0.05,
+      "no_bid": 0.95,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.01,
+      "net_edge": -0.05,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.679253+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.75",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.75 million",
+      "model_yes_prob": 0.01,
+      "yes_bid": 0.0,
+      "yes_ask": 0.05,
+      "no_bid": 0.95,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.01,
+      "net_edge": -0.05,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:34.878477+00:00",
+      "ticker": "KXTSAD-26DEC19-T2500000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,500,000 passengers",
+      "model_yes_prob": 0.7907195908380278,
+      "yes_bid": 0.76,
+      "yes_ask": 0.86,
+      "no_bid": 0.14,
+      "no_ask": 0.24,
+      "best_side": "NO",
+      "win_prob": 0.20928040916197221,
+      "net_edge": -0.05071959083802778,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:35.687979+00:00",
+      "ticker": "KXTSAW-26DEC20-A2.30",
+      "series": "KXTSAW",
+      "label": "Nationwide",
+      "target_date": "2026-12-20",
+      "bracket": "Above 2.3 million",
+      "model_yes_prob": 0.99,
+      "yes_bid": 0.94,
+      "yes_ask": 0.99,
+      "no_bid": 0.01,
+      "no_ask": 0.06,
+      "best_side": "NO",
+      "win_prob": 0.010000000000000009,
+      "net_edge": -0.05999999999999999,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:33.137696+00:00",
+      "ticker": "KXTSAD-26DEC19-T2800000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,800,000 passengers",
+      "model_yes_prob": 0.04367968296734559,
+      "yes_bid": 0.0,
+      "yes_ask": 0.13,
+      "no_bid": 0.87,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.04367968296734559,
+      "net_edge": -0.09632031703265441,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:33.133478+00:00",
+      "ticker": "KXTSAD-26DEC19-T3100000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 3,100,000 passengers",
+      "model_yes_prob": 0.01,
+      "yes_bid": 0.0,
+      "yes_ask": 0.1,
+      "no_bid": 0.9,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.01,
+      "net_edge": -0.1,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:33.135081+00:00",
+      "ticker": "KXTSAD-26DEC19-T3000000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 3,000,000 passengers",
+      "model_yes_prob": 0.01,
+      "yes_bid": 0.0,
+      "yes_ask": 0.1,
+      "no_bid": 0.9,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.01,
+      "net_edge": -0.1,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    },
+    {
+      "scanned_utc": "2026-12-19T14:59:33.136665+00:00",
+      "ticker": "KXTSAD-26DEC19-T2900000",
+      "series": "KXTSAD",
+      "label": "Nationwide",
+      "target_date": "2026-12-19",
+      "bracket": "At least 2,900,000 passengers",
+      "model_yes_prob": 0.01,
+      "yes_bid": 0.0,
+      "yes_ask": 0.1,
+      "no_bid": 0.9,
+      "no_ask": 1.0,
+      "best_side": "YES",
+      "win_prob": 0.01,
+      "net_edge": -0.1,
+      "model_note": "weekday aligned YoY 0.944",
+      "action": "SKIP"
+    }
+  ],
+  "equity_curve": [
+    {
+      "ts_utc": "2026-12-13T17:33:10.104627+00:00",
+      "cash": 951.76,
+      "exposure": 48.24,
+      "equity": 1019.77,
+      "realized": 0.0
+    },
+    {
+      "ts_utc": "2026-12-13T17:49:44.664026+00:00",
+      "cash": 951.76,
+      "exposure": 48.24,
+      "equity": 1020.61,
+      "realized": 0.0
+    },
+    {
+      "ts_utc": "2026-12-13T18:08:07.536714+00:00",
+      "cash": 951.76,
+      "exposure": 48.24,
+      "equity": 1020.25,
+      "realized": 0.0
+    },
+    {
+      "ts_utc": "2026-12-13T18:24:42.059809+00:00",
+      "cash": 951.76,
+      "exposure": 48.24,
+      "equity": 1021.45,
+      "realized": 0.0
+    },
+    {
+      "ts_utc": "2026-12-13T18:57:04.927000+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1022.99,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T19:19:15.286469+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1022.99,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T19:39:43.821046+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1020.775,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T19:57:13.394337+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1021.3299999999999,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T20:14:36.826521+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1021.885,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T20:32:04.622409+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1021.885,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T20:48:39.526984+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1023.545,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T21:05:25.697194+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1023.545,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T21:22:05.264510+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1023.545,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T21:44:07.283223+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1023.545,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T22:02:16.546431+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1022.99,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T22:20:21.330491+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1034.09,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T22:37:19.220186+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1034.095,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T22:54:53.256464+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1035.205,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T23:12:50.161360+00:00",
+      "cash": 960.4,
+      "exposure": 41.160000000000004,
+      "equity": 1035.205,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T23:30:58.939757+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1035.125,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-13T23:55:08.407574+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1035.125,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T00:12:04.875961+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1037.885,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T00:35:04.399115+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1038.1399999999999,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T00:52:10.376553+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.11,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T01:14:23.838537+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1033.22,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T01:31:35.325755+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.665,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T01:51:09.365777+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1031.0,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T02:08:10.529901+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1031.0,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T02:25:44.541864+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1031.0,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T02:42:32.921282+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.6599999999999,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T03:06:35.503358+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.645,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T03:23:29.245325+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1030.985,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T04:12:03.206024+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1030.985,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T04:28:58.652812+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1030.985,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T04:45:48.519991+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1030.985,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T05:03:04.881185+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1036.8049999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T05:21:32.167565+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1036.8049999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T05:38:45.623281+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1036.8049999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T05:56:02.260387+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1037.915,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T06:13:37.107431+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.395,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T06:32:01.370507+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.395,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T06:49:39.293039+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.9499999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T07:07:21.486670+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.9199999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T07:25:10.675939+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.905,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T08:24:30.063519+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.905,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T10:17:33.898750+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1032.905,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T11:17:21.855255+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1031.245,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T11:36:24.175906+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1031.245,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T11:54:53.358150+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1029.01,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T12:34:37.701288+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1150.9499999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T13:09:02.059282+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1150.9499999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T13:27:31.664285+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1150.9499999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T13:47:18.631005+00:00",
+      "cash": 959.4499999999999,
+      "exposure": 42.11000000000001,
+      "equity": 1150.9499999999998,
+      "realized": 1.5599999999999987
+    },
+    {
+      "ts_utc": "2026-12-14T14:07:25.299891+00:00",
+      "cash": 955.19,
+      "exposure": 45.17,
+      "equity": 1144.47,
+      "realized": 0.35999999999999877
+    },
+    {
+      "ts_utc": "2026-12-14T14:26:58.275566+00:00",
+      "cash": 1121.19,
+      "exposure": 4.26,
+      "equity": 1125.03,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T14:44:32.185091+00:00",
+      "cash": 1121.19,
+      "exposure": 4.26,
+      "equity": 1125.03,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T15:02:51.655027+00:00",
+      "cash": 1113.05,
+      "exposure": 12.399999999999999,
+      "equity": 1120.5049999999999,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T15:28:27.772661+00:00",
+      "cash": 1108.66,
+      "exposure": 16.79,
+      "equity": 1119.905,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T15:46:28.649528+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1110.77,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T16:04:30.389694+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.25,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T16:22:20.322420+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.3600000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T16:40:34.251193+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1112.055,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T17:03:22.985693+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.69,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T17:21:17.001126+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.555,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T17:49:22.855297+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.655,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T18:10:09.791646+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.7450000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T18:28:07.248899+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.7450000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T18:45:39.302543+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.845,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T19:04:26.612674+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1111.9650000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T19:58:43.664784+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1109.905,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T20:16:38.539278+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1109.64,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T20:59:09.578487+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1109.5900000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T21:52:14.669467+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1107.89,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T22:22:39.592230+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1107.74,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T22:58:58.868188+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1107.83,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T23:28:44.344017+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1107.01,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-14T23:46:08.498386+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.8700000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T00:15:51.656884+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.825,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T00:37:12.658265+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.825,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T00:55:04.312441+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.585,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T01:17:20.280698+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.57,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T01:35:16.144932+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.125,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T01:53:09.717423+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.115,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T02:55:06.464680+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.95,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T04:13:50.295177+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.885,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T05:11:29.141177+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1105.285,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T06:30:45.803035+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1105.8500000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T06:48:51.513282+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1105.8500000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T07:07:00.768762+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1105.755,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T08:26:14.513889+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.8600000000001,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T10:59:34.594382+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.435,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T11:35:21.613358+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1106.25,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T12:05:24.118983+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1171.145,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T12:33:27.253953+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1170.44,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T12:52:51.835923+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1170.25,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T13:11:33.920366+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1148.445,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T13:30:03.101673+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1148.025,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T13:48:07.679064+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1148.025,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T14:07:52.637665+00:00",
+      "cash": 1083.96,
+      "exposure": 41.49,
+      "equity": 1148.095,
+      "realized": 125.45
+    },
+    {
+      "ts_utc": "2026-12-15T14:26:19.099250+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.095,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T14:44:04.337086+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.095,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T15:02:26.684247+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.025,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T15:21:10.388899+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.0900000000001,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T15:39:11.215891+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.16,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T15:56:40.340204+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.38,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T16:14:29.115081+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.7450000000001,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T16:52:26.521650+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.675,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T17:09:52.932460+00:00",
+      "cash": 1088.96,
+      "exposure": 24.700000000000003,
+      "equity": 1102.675,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T17:27:58.234964+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T17:51:31.680055+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T18:14:34.170586+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T18:32:52.174616+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T18:51:25.937563+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T19:09:53.390320+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1100.175,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T19:28:43.904819+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.425,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T19:48:07.245720+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.805,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T20:13:02.366693+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.805,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T20:31:09.103705+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.805,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T20:49:48.526732+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.805,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T21:08:20.835973+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1099.805,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T21:27:43.775912+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.455,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T21:45:15.745583+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.455,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T22:06:06.995864+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.455,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T22:58:37.843779+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.455,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T23:15:58.699170+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.35,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T23:34:17.623548+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.35,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-15T23:52:49.289152+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.35,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T00:41:49.047640+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1098.42,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T01:36:10.417862+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1101.755,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T02:11:48.046322+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.41,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T02:30:01.657183+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1105.005,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T03:11:50.404786+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1104.685,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T04:22:58.507763+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.41,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T04:52:08.430137+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.175,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T05:10:04.242299+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.175,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T05:28:47.544698+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.58,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T06:38:42.807940+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.25,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T06:57:05.698994+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.06,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T07:15:40.844116+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.055,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T08:30:30.846018+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1103.055,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T11:06:15.636422+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.5,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T11:38:19.410080+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1102.505,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T12:05:03.725892+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1120.67,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T12:40:08.983634+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1120.655,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T13:12:53.412870+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1120.795,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T13:31:15.226425+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1121.065,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T13:50:00.553608+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1112.92,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T14:08:41.676558+00:00",
+      "cash": 1079.74,
+      "exposure": 33.92,
+      "equity": 1111.555,
+      "realized": 113.66000000000001
+    },
+    {
+      "ts_utc": "2026-12-16T14:26:53.032843+00:00",
+      "cash": 1079.74,
+      "exposure": 24.700000000000003,
+      "equity": 1093.32,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T15:03:57.841242+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.085,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T15:22:41.332518+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.085,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T15:40:53.284822+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.295,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T15:59:49.857237+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.2250000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T16:19:54.461979+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.295,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T17:03:23.096895+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.0900000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T17:23:29.781405+00:00",
+      "cash": 1071.44,
+      "exposure": 33.0,
+      "equity": 1090.0900000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T17:55:04.452045+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1089.025,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T18:14:28.840140+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1089.785,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T18:48:23.173890+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1089.2050000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T19:09:59.974302+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.49,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T19:31:04.834278+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.15,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T19:51:41.552634+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.065,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T20:16:54.032753+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.8500000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T21:11:20.303882+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.8300000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T21:34:17.064241+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.8100000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T22:01:28.459036+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.8200000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T22:20:19.152240+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.98,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T22:50:47.275908+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.005,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T23:21:48.520217+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.0700000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T23:39:13.613374+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.0700000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-16T23:56:59.240622+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.065,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T00:34:42.827398+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.075,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T00:53:44.448484+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.085,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T01:11:37.055650+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.16,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T01:29:18.113143+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.17,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T01:48:21.969872+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.1000000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T02:06:33.497210+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.17,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T02:24:09.768554+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T02:41:42.382156+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T03:01:56.032308+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T03:19:58.968391+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.055,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T03:37:26.964011+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T03:54:48.955060+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T05:07:18.342265+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1089.3400000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T06:39:22.060346+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1089.3400000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T06:57:10.613493+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.17,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T07:14:53.194159+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1088.1000000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T07:32:48.712476+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.71,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T08:18:00.292278+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1099.5700000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T08:35:52.652986+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1099.5700000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T09:43:18.802264+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1101.39,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T11:07:38.002117+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1087.5800000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T11:25:25.752695+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1085.63,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T11:43:27.116231+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1085.17,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T12:01:40.132748+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1135.0800000000002,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T12:20:52.779249+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1137.94,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T12:38:46.012542+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1137.94,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T12:56:37.358784+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1137.94,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T13:14:23.583668+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1138.94,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T13:34:11.960126+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1125.9650000000001,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T13:52:04.827033+00:00",
+      "cash": 1062.13,
+      "exposure": 42.31,
+      "equity": 1126.625,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T14:11:45.443151+00:00",
+      "cash": 1052.77,
+      "exposure": 51.67,
+      "equity": 1124.125,
+      "realized": 104.44
+    },
+    {
+      "ts_utc": "2026-12-17T14:30:01.173580+00:00",
+      "cash": 1052.77,
+      "exposure": 34.06,
+      "equity": 1076.375,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T14:50:15.578974+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1071.17,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T15:10:19.193975+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1071.195,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T15:29:56.094671+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1071.4850000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T15:49:12.594201+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1071.4850000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T17:12:16.405721+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1071.255,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T17:29:36.420462+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.88,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T17:47:34.849748+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.56,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T18:05:11.761336+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.055,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T18:24:18.187395+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.285,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T18:41:38.490048+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.285,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T19:28:54.175879+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.065,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T20:50:50.483525+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.055,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T21:09:28.959230+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.195,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T21:43:37.624953+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.195,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T22:07:14.812231+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.185,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T22:35:18.511942+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1070.185,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T22:52:52.094303+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.7250000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T23:10:31.275525+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.58,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T23:28:42.144499+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.58,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-17T23:46:12.729635+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.005,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T00:06:20.795102+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.005,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T00:35:04.648446+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.1200000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T00:52:32.101857+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.465,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T01:11:39.158291+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.465,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T01:29:11.605227+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.465,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T02:06:33.125604+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.46,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T02:35:24.260592+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.345,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T02:54:50.637577+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.345,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T03:13:42.598516+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1069.345,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T03:33:06.146918+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1068.565,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T03:51:28.922962+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1068.165,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T05:09:18.060182+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.95,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T05:27:57.614299+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.925,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T05:46:42.232801+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.96,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T06:35:01.312128+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.51,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T06:54:34.743970+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.515,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T07:13:54.512270+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.52,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T08:22:25.883210+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.525,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T10:15:17.996520+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.9850000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T11:03:52.780823+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1064.8,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T11:43:45.368076+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1065.3500000000001,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T12:05:38.076114+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1110.33,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T12:41:23.896238+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1110.315,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T13:02:54.872441+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1110.335,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T13:22:12.662773+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1111.58,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T13:41:25.587235+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1113.18,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T14:00:29.812197+00:00",
+      "cash": 1044.47,
+      "exposure": 42.36000000000001,
+      "equity": 1113.095,
+      "realized": 86.83
+    },
+    {
+      "ts_utc": "2026-12-18T14:21:34.020684+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1057.215,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T14:40:06.752926+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1056.6,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T14:58:38.509883+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1056.945,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T15:18:07.406650+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1055.63,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T15:38:27.794674+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1055.915,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T15:58:34.980692+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1059.885,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T16:25:43.720586+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1064.045,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T17:07:57.629632+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1058.98,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T17:26:59.629187+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1064.2,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T18:04:45.529459+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1064.21,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T18:25:02.056342+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1065.38,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T18:43:25.140878+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1064.84,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T19:01:54.418790+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.565,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T19:20:12.805629+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.775,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T19:40:20.333804+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.775,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T19:59:30.337450+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.38,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T20:17:51.990986+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.305,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T20:36:15.390659+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1062.89,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T20:56:20.743437+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.025,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T21:15:00.020876+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.115,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T21:34:22.450828+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1062.545,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T21:53:04.478512+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1062.545,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T22:13:12.472220+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1062.44,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T22:31:30.495447+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.04,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T22:49:42.402638+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.04,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T23:09:27.852383+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.04,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T23:29:20.889786+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1061.65,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-18T23:47:44.926294+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1060.41,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T00:07:03.117925+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1060.8,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T01:25:38.143246+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.865,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T01:43:51.680374+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.865,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T02:02:16.288696+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1063.865,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T02:34:30.353109+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1067.665,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T04:11:05.812104+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1067.725,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T06:26:53.221551+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.52,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T06:46:09.285192+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.415,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T07:05:05.659458+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.45,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T08:21:27.224393+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.135,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T10:12:22.706492+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.235,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T11:08:26.726656+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.235,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T11:42:51.565886+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1068.235,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T12:07:00.600460+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1095.835,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T12:27:19.658605+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1095.835,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T13:02:33.809295+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1095.835,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T13:21:51.249270+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1095.84,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T13:41:33.227557+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1094.75,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T14:00:35.477595+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1094.96,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T14:19:28.831422+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1094.9850000000001,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T14:37:25.069190+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1094.9850000000001,
+      "realized": 69.17
+    },
+    {
+      "ts_utc": "2026-12-19T14:59:35.699727+00:00",
+      "cash": 1026.49,
+      "exposure": 42.68,
+      "equity": 1095.09,
+      "realized": 69.17
+    }
+  ],
+  "series_tracked": [
+    "KXTSAD",
+    "KXTSAW"
+  ],
+  "notes": "TSA published screening counts and weekday-aligned prior-year forecasts.",
+  "live_like": {
+    "label": "Live-like fills (honest count)",
+    "target": 200,
+    "since_utc": "2026-12-13T22:02:12.676914+00:00",
+    "since_et": "Dec 13, 5:02 PM ET",
+    "progress": "10 of 200",
+    "new": {
+      "settled_count": 10,
+      "wins": 1,
+      "losses": 9,
+      "pnl": -57.23,
+      "money_bet": 62.23,
+      "wallet": {
+        "start": 1000.0,
+        "cash": 900.09,
+        "realized_pnl": -57.23,
+        "label": "fresh live-like paper wallet used for bet sizing (starts at the switch time; old paper profits are NOT in it)"
+      },
+      "open_count": 6
+    },
+    "old_paper_optimistic": {
+      "label": "old paper (optimistic)",
+      "note": "booked at the scanned price with no depth check; kept for comparison only; display only, not used for sizing",
+      "wallet_cash_display_only": 1126.4,
+      "settled_count": 7,
+      "wins": 3,
+      "losses": 4,
+      "pnl": 126.4,
+      "money_bet": 48.24,
+      "open_count": 0
+    },
+    "signals_since": {
+      "signals": 33,
+      "filled": 16,
+      "partial": 0,
+      "missed": 17,
+      "skipped": 0,
+      "missed_reasons": {
+        "thin_book": 17
+      },
+      "by_price_src": {
+        "rest": {
+          "signals": 33,
+          "filled": 16,
+          "partial": 0,
+          "missed": 17,
+          "skipped": 0
+        }
+      }
+    }
+  },
+  "price_stream": {
+    "kalshi": "REST market + REST order book re-check (no stream for these markets)",
+    "fresh": false
+  }
+}
